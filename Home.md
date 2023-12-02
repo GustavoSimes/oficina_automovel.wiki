@@ -14,6 +14,30 @@ Ao contribuir para a documentação da Oficina Automóvel, siga estas etapas:
 
 1. **Crie uma nova página:** Para adicionar documentação sobre uma nova funcionalidade, crie uma nova página na Wiki. Nomeie a página de forma clara e concisa.
 
-2. **Estrutura da Página:**
+2. **Exemplos e Códigos:** Se possível, inclua exemplos de código ou capturas de tela para ilustrar o uso da funcionalidade.
+
+3. **Git e GitHub:**
+   - **Clone o Repositório:** Comece clonando o repositório da Oficina Automóvel para o seu ambiente local usando o comando:
+     ```bash
+     git clone https://github.com/GustavoSimes/oficina_automovel.git
+     ```
+
+   - **Crie uma Branch:** Antes de fazer alterações, crie uma branch específica para a nova funcionalidade:
+     ```bash
+     git checkout -b nome-da-sua-branch
+     ```
+
+   - **Faça as Modificações:** Adicione ou modifique a documentação conforme necessário.
+
+   - **Commit e Push:** Quando as alterações estiverem prontas, faça commit e envie para o GitHub:
+     ```bash
+     git add .
+     git commit -m "Adiciona documentação para [sua funcionalidade]"
+     git push origin nome-da-sua-branch
+     ```
+
+   - **Pull Request:** No GitHub, crie um Pull Request para revisão das suas alterações.
+
+4. **Estrutura da Página:**
    - **Título:** Dê um título claro à sua página, indicando a funcionalidade ou tema abordado.
    - **Seções:** Divida a página em secções para facilitar a leitura. Por exemplo: "Como Usar", "Configuração", "Exemplos", etc.
