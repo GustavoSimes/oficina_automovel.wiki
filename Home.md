@@ -48,4 +48,19 @@ Ao contribuir para a documentação da Oficina Automóvel, siga estas etapas:
    - **Mantenha a Consistência:** Mantenha o estilo consistente com o restante da documentação. Use formatação Markdown para melhor legibilidade.
 
 6. **Discussões e Perguntas:**
-   - Se tiver dúvidas sobre o processo, utilize a seção de discussões na Wiki ou crie um tópico no repositório para receber ajuda da comunidade.
+   - Se tiver dúvidas sobre o processo, utilize a secção de discussões na Wiki ou crie um tópico no repositório para receber ajuda da comunidade.
+
+## Contribuidores
+
+Agradecemos a todos os contribuidores que ajudam a melhorar a documentação da Oficina Automóvel.
+
+- Lead Documenter e Wiki Enthusiast - [Abel Dias](https://github.com/AbelFDias)
+
+A sua contribuição é valiosa para tornar a Wiki um recurso abrangente para todos os utilizadores da Oficina Automóvel!
+
+### Correções e Atualizações
+
+Se encontrar informações desatualizadas ou incorretas na Wiki, sinta-se à vontade para corrigi-las:
+
+1. **Edite a Página:** Utilize a opção de edição da página na interface da Wiki para fazer correções.
+2. **Mantenha a Consistência:** Mantenha o estilo consistente com o restante da documentação. Use formatação Markdown para melhor legibilidade.
